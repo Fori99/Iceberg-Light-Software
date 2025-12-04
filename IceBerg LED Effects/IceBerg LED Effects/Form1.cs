@@ -41,5 +41,12 @@ namespace IceBerg_LED_Effects
             panel1.Controls.Clear();
             panel1.Controls.Add(tetrisFill);
         }
+
+        private void waveEffectToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            WaveEffect waveEffect = new WaveEffect();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(waveEffect);
+        }
     }
 }

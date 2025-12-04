@@ -35,13 +35,14 @@
             pulseEffectToolStripMenuItem = new ToolStripMenuItem();
             panel1 = new Panel();
             tetrisFillEffectToolStripMenuItem = new ToolStripMenuItem();
+            waveEffectToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // menuStrip1
             // 
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { snakeEffectToolStripMenuItem, rainEffectToolStripMenuItem, blitzEffectToolStripMenuItem, pulseEffectToolStripMenuItem, tetrisFillEffectToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { snakeEffectToolStripMenuItem, rainEffectToolStripMenuItem, blitzEffectToolStripMenuItem, pulseEffectToolStripMenuItem, tetrisFillEffectToolStripMenuItem, waveEffectToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(800, 28);
@@ -84,12 +85,19 @@
             panel1.TabIndex = 1;
             // 
             // tetrisFillEffectToolStripMenuItem
-            // 
+            //
             tetrisFillEffectToolStripMenuItem.Name = "tetrisFillEffectToolStripMenuItem";
             tetrisFillEffectToolStripMenuItem.Size = new Size(123, 24);
             tetrisFillEffectToolStripMenuItem.Text = "Tetris Fill Effect";
             tetrisFillEffectToolStripMenuItem.Click += tetrisFillEffectToolStripMenuItem_Click;
-            // 
+            //
+            // waveEffectToolStripMenuItem
+            //
+            waveEffectToolStripMenuItem.Name = "waveEffectToolStripMenuItem";
+            waveEffectToolStripMenuItem.Size = new Size(99, 24);
+            waveEffectToolStripMenuItem.Text = "Wave Effect";
+            waveEffectToolStripMenuItem.Click += waveEffectToolStripMenuItem_Click;
+            //
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -118,5 +126,6 @@
         private ToolStripMenuItem blitzEffectToolStripMenuItem;
         private ToolStripMenuItem pulseEffectToolStripMenuItem;
         private ToolStripMenuItem tetrisFillEffectToolStripMenuItem;
+        private ToolStripMenuItem waveEffectToolStripMenuItem;
     }
 }
