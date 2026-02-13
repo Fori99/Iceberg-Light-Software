@@ -36,13 +36,19 @@
             panel1 = new Panel();
             tetrisFillEffectToolStripMenuItem = new ToolStripMenuItem();
             waveEffectToolStripMenuItem = new ToolStripMenuItem();
+            stValentine2026ToolStripMenuItem = new ToolStripMenuItem();
+            liquidFillToolStripMenuItem = new ToolStripMenuItem();
+            heartbeatEffectToolStripMenuItem = new ToolStripMenuItem();
+            champagneSparksToolStripMenuItem = new ToolStripMenuItem();
+            heartSparksToolStripMenuItem = new ToolStripMenuItem();
+            candyCaneSpinToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // menuStrip1
             // 
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { snakeEffectToolStripMenuItem, rainEffectToolStripMenuItem, blitzEffectToolStripMenuItem, pulseEffectToolStripMenuItem, tetrisFillEffectToolStripMenuItem, waveEffectToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { snakeEffectToolStripMenuItem, rainEffectToolStripMenuItem, blitzEffectToolStripMenuItem, pulseEffectToolStripMenuItem, tetrisFillEffectToolStripMenuItem, waveEffectToolStripMenuItem, stValentine2026ToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Size = new Size(800, 28);
@@ -98,6 +104,48 @@
             waveEffectToolStripMenuItem.Text = "Wave Effect";
             waveEffectToolStripMenuItem.Click += waveEffectToolStripMenuItem_Click;
             //
+            // stValentine2026ToolStripMenuItem
+            //
+            stValentine2026ToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { liquidFillToolStripMenuItem, heartbeatEffectToolStripMenuItem, champagneSparksToolStripMenuItem, heartSparksToolStripMenuItem, candyCaneSpinToolStripMenuItem });
+            stValentine2026ToolStripMenuItem.Name = "stValentine2026ToolStripMenuItem";
+            stValentine2026ToolStripMenuItem.Size = new Size(130, 24);
+            stValentine2026ToolStripMenuItem.Text = "St Valentine 2026";
+            //
+            // liquidFillToolStripMenuItem
+            //
+            liquidFillToolStripMenuItem.Name = "liquidFillToolStripMenuItem";
+            liquidFillToolStripMenuItem.Size = new Size(170, 26);
+            liquidFillToolStripMenuItem.Text = "Liquid Fill";
+            liquidFillToolStripMenuItem.Click += liquidFillToolStripMenuItem_Click;
+            //
+            // heartbeatEffectToolStripMenuItem
+            //
+            heartbeatEffectToolStripMenuItem.Name = "heartbeatEffectToolStripMenuItem";
+            heartbeatEffectToolStripMenuItem.Size = new Size(210, 26);
+            heartbeatEffectToolStripMenuItem.Text = "3D Organic Heartbeat";
+            heartbeatEffectToolStripMenuItem.Click += heartbeatEffectToolStripMenuItem_Click;
+            //
+            // champagneSparksToolStripMenuItem
+            //
+            champagneSparksToolStripMenuItem.Name = "champagneSparksToolStripMenuItem";
+            champagneSparksToolStripMenuItem.Size = new Size(210, 26);
+            champagneSparksToolStripMenuItem.Text = "Champagne Sparks";
+            champagneSparksToolStripMenuItem.Click += champagneSparksToolStripMenuItem_Click;
+            //
+            // heartSparksToolStripMenuItem
+            //
+            heartSparksToolStripMenuItem.Name = "heartSparksToolStripMenuItem";
+            heartSparksToolStripMenuItem.Size = new Size(210, 26);
+            heartSparksToolStripMenuItem.Text = "Heart Sparks";
+            heartSparksToolStripMenuItem.Click += heartSparksToolStripMenuItem_Click;
+            //
+            // candyCaneSpinToolStripMenuItem
+            //
+            candyCaneSpinToolStripMenuItem.Name = "candyCaneSpinToolStripMenuItem";
+            candyCaneSpinToolStripMenuItem.Size = new Size(210, 26);
+            candyCaneSpinToolStripMenuItem.Text = "Candy Cane Spin";
+            candyCaneSpinToolStripMenuItem.Click += candyCaneSpinToolStripMenuItem_Click;
+            //
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -127,5 +175,11 @@
         private ToolStripMenuItem pulseEffectToolStripMenuItem;
         private ToolStripMenuItem tetrisFillEffectToolStripMenuItem;
         private ToolStripMenuItem waveEffectToolStripMenuItem;
+        private ToolStripMenuItem stValentine2026ToolStripMenuItem;
+        private ToolStripMenuItem liquidFillToolStripMenuItem;
+        private ToolStripMenuItem heartbeatEffectToolStripMenuItem;
+        private ToolStripMenuItem champagneSparksToolStripMenuItem;
+        private ToolStripMenuItem heartSparksToolStripMenuItem;
+        private ToolStripMenuItem candyCaneSpinToolStripMenuItem;
     }
 }

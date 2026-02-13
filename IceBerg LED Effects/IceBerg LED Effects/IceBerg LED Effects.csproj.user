@@ -4,8 +4,23 @@
     <Compile Update="BlitzEffect.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="CandyCaneSpin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ChampagneSparks.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="Form1.cs">
       <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="HeartbeatEffect.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="HeartSparks.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="LiquidFill.cs">
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="PulseEffect.cs">
       <SubType>UserControl</SubType>
@@ -17,6 +32,9 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="TetrisFill.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="WaveEffect.cs">
       <SubType>UserControl</SubType>
     </Compile>
   </ItemGroup>

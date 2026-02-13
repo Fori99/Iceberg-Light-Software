@@ -18,7 +18,7 @@ namespace IceBerg_LED_Effects
             outputVideo = $"\"{outputVideo}\"";
 
             // FFmpeg command
-            string ffmpegCommand = $"-framerate {frameRate} -i {fullInputPath} -c:v libx264 -pix_fmt yuv420p {outputVideo}";
+            string ffmpegCommand = $"-y -framerate {frameRate} -i {fullInputPath} -c:v libx264 -pix_fmt yuv420p {outputVideo}";
             Console.WriteLine(ffmpegCommand);
 
             try

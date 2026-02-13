@@ -48,5 +48,40 @@ namespace IceBerg_LED_Effects
             panel1.Controls.Clear();
             panel1.Controls.Add(waveEffect);
         }
+
+        private void liquidFillToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            LiquidFill liquidFill = new LiquidFill();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(liquidFill);
+        }
+
+        private void heartbeatEffectToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            HeartbeatEffect heartbeatEffect = new HeartbeatEffect();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(heartbeatEffect);
+        }
+
+        private void champagneSparksToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ChampagneSparks champagneSparks = new ChampagneSparks();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(champagneSparks);
+        }
+
+        private void heartSparksToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            HeartSparks heartSparks = new HeartSparks();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(heartSparks);
+        }
+
+        private void candyCaneSpinToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            CandyCaneSpin candyCaneSpin = new CandyCaneSpin();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(candyCaneSpin);
+        }
     }
 }
