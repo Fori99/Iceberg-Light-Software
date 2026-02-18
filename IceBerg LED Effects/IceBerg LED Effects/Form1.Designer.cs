@@ -42,6 +42,12 @@
             champagneSparksToolStripMenuItem = new ToolStripMenuItem();
             heartSparksToolStripMenuItem = new ToolStripMenuItem();
             candyCaneSpinToolStripMenuItem = new ToolStripMenuItem();
+            splitSpreadToolStripMenuItem = new ToolStripMenuItem();
+            splitFillToolStripMenuItem = new ToolStripMenuItem();
+            valentineGradientToolStripMenuItem = new ToolStripMenuItem();
+            fadeToBlackToolStripMenuItem = new ToolStripMenuItem();
+            dualCirclePulseToolStripMenuItem = new ToolStripMenuItem();
+            dualCircleFillToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -106,7 +112,7 @@
             //
             // stValentine2026ToolStripMenuItem
             //
-            stValentine2026ToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { liquidFillToolStripMenuItem, heartbeatEffectToolStripMenuItem, champagneSparksToolStripMenuItem, heartSparksToolStripMenuItem, candyCaneSpinToolStripMenuItem });
+            stValentine2026ToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { liquidFillToolStripMenuItem, heartbeatEffectToolStripMenuItem, champagneSparksToolStripMenuItem, heartSparksToolStripMenuItem, candyCaneSpinToolStripMenuItem, splitSpreadToolStripMenuItem, splitFillToolStripMenuItem, valentineGradientToolStripMenuItem, fadeToBlackToolStripMenuItem, dualCirclePulseToolStripMenuItem, dualCircleFillToolStripMenuItem });
             stValentine2026ToolStripMenuItem.Name = "stValentine2026ToolStripMenuItem";
             stValentine2026ToolStripMenuItem.Size = new Size(130, 24);
             stValentine2026ToolStripMenuItem.Text = "St Valentine 2026";
@@ -146,6 +152,48 @@
             candyCaneSpinToolStripMenuItem.Text = "Candy Cane Spin";
             candyCaneSpinToolStripMenuItem.Click += candyCaneSpinToolStripMenuItem_Click;
             //
+            // splitSpreadToolStripMenuItem
+            //
+            splitSpreadToolStripMenuItem.Name = "splitSpreadToolStripMenuItem";
+            splitSpreadToolStripMenuItem.Size = new Size(210, 26);
+            splitSpreadToolStripMenuItem.Text = "Split Spread";
+            splitSpreadToolStripMenuItem.Click += splitSpreadToolStripMenuItem_Click;
+            //
+            // splitFillToolStripMenuItem
+            //
+            splitFillToolStripMenuItem.Name = "splitFillToolStripMenuItem";
+            splitFillToolStripMenuItem.Size = new Size(210, 26);
+            splitFillToolStripMenuItem.Text = "Split Fill";
+            splitFillToolStripMenuItem.Click += splitFillToolStripMenuItem_Click;
+            //
+            // valentineGradientToolStripMenuItem
+            //
+            valentineGradientToolStripMenuItem.Name = "valentineGradientToolStripMenuItem";
+            valentineGradientToolStripMenuItem.Size = new Size(210, 26);
+            valentineGradientToolStripMenuItem.Text = "Valentine's Gradient";
+            valentineGradientToolStripMenuItem.Click += valentineGradientToolStripMenuItem_Click;
+            //
+            // fadeToBlackToolStripMenuItem
+            //
+            fadeToBlackToolStripMenuItem.Name = "fadeToBlackToolStripMenuItem";
+            fadeToBlackToolStripMenuItem.Size = new Size(210, 26);
+            fadeToBlackToolStripMenuItem.Text = "Fade to Black";
+            fadeToBlackToolStripMenuItem.Click += fadeToBlackToolStripMenuItem_Click;
+            //
+            // dualCirclePulseToolStripMenuItem
+            //
+            dualCirclePulseToolStripMenuItem.Name = "dualCirclePulseToolStripMenuItem";
+            dualCirclePulseToolStripMenuItem.Size = new Size(210, 26);
+            dualCirclePulseToolStripMenuItem.Text = "Dual Circle Pulse";
+            dualCirclePulseToolStripMenuItem.Click += dualCirclePulseToolStripMenuItem_Click;
+            //
+            // dualCircleFillToolStripMenuItem
+            //
+            dualCircleFillToolStripMenuItem.Name = "dualCircleFillToolStripMenuItem";
+            dualCircleFillToolStripMenuItem.Size = new Size(210, 26);
+            dualCircleFillToolStripMenuItem.Text = "Dual Circle Fill";
+            dualCircleFillToolStripMenuItem.Click += dualCircleFillToolStripMenuItem_Click;
+            //
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -181,5 +229,11 @@
         private ToolStripMenuItem champagneSparksToolStripMenuItem;
         private ToolStripMenuItem heartSparksToolStripMenuItem;
         private ToolStripMenuItem candyCaneSpinToolStripMenuItem;
+        private ToolStripMenuItem splitSpreadToolStripMenuItem;
+        private ToolStripMenuItem splitFillToolStripMenuItem;
+        private ToolStripMenuItem valentineGradientToolStripMenuItem;
+        private ToolStripMenuItem fadeToBlackToolStripMenuItem;
+        private ToolStripMenuItem dualCirclePulseToolStripMenuItem;
+        private ToolStripMenuItem dualCircleFillToolStripMenuItem;
     }
 }

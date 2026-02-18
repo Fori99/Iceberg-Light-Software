@@ -83,5 +83,47 @@ namespace IceBerg_LED_Effects
             panel1.Controls.Clear();
             panel1.Controls.Add(candyCaneSpin);
         }
+
+        private void splitSpreadToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            SplitSpread splitSpread = new SplitSpread();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(splitSpread);
+        }
+
+        private void splitFillToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            SplitFill splitFill = new SplitFill();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(splitFill);
+        }
+
+        private void valentineGradientToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            ValentineGradient valentineGradient = new ValentineGradient();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(valentineGradient);
+        }
+
+        private void fadeToBlackToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FadeToBlack fadeToBlack = new FadeToBlack();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(fadeToBlack);
+        }
+
+        private void dualCirclePulseToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            DualCirclePulse dualCirclePulse = new DualCirclePulse();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(dualCirclePulse);
+        }
+
+        private void dualCircleFillToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            DualCircleFill dualCircleFill = new DualCircleFill();
+            panel1.Controls.Clear();
+            panel1.Controls.Add(dualCircleFill);
+        }
     }
 }

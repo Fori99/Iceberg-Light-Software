@@ -10,6 +10,15 @@
     <Compile Update="ChampagneSparks.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="DualCircleFill.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="DualCirclePulse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="FadeToBlack.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -31,7 +40,16 @@
     <Compile Update="SnakeEffect.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Update="SplitFill.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="SplitSpread.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="TetrisFill.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ValentineGradient.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Update="WaveEffect.cs">
